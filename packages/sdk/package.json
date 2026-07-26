@@ -39,7 +39,7 @@
     "fta-cli": "^3.0.0",
     "typedoc": "^0.28.19",
     "typescript": "^6.0.2",
-    "wrangler": "^4.84.1"
+    "wrangler": "^4.114.0"
   },
   "dependencies": {
     "@hardpointlabs/length-prefixed-stream": "^2.0.6",
